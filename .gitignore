@@ -1,0 +1,12 @@
+.DS_Store
+.worktrees/
+docs/
+node_modules/
+dist/
+.angular/
+coverage/
+.env
+.env.*
+!.env.example
+.adminjs/
+package-lock.json

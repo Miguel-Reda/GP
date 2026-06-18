@@ -1,0 +1,58 @@
+:root {
+  --khalty-color-cream: #fcf7f1;
+  --khalty-color-sand: #eadfce;
+  --khalty-color-paper: #fffdf9;
+  --khalty-color-terracotta: #c96f4a;
+  --khalty-color-clay: #8b4326;
+  --khalty-color-saffron: #d6a43a;
+  --khalty-color-olive: #6f7c4b;
+  --khalty-color-ink: #241815;
+  --khalty-color-smoke: #6f5a4d;
+
+  --khalty-color-caramel: var(--khalty-color-terracotta);
+  --khalty-color-berry: var(--khalty-color-clay);
+
+  --khalty-color-border-soft: #dccdbc;
+  --khalty-color-border-strong: #bfa38c;
+  --khalty-color-danger: #a94e32;
+  --khalty-color-focus-ring: #c96f4a;
+
+  --khalty-font-display: "Newsreader", "Fraunces", "Georgia", serif;
+  --khalty-font-body: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+  --khalty-font-mono: "SFMono-Regular", "SF Mono", "Consolas", monospace;
+
+  --khalty-surface-app: var(--khalty-color-cream);
+  --khalty-surface-muted: var(--khalty-color-sand);
+  --khalty-surface-card: var(--khalty-color-paper);
+  --khalty-surface-emphasis: linear-gradient(180deg, #fffaf4 0%, #f3e4d3 100%);
+  --khalty-text-default: var(--khalty-color-ink);
+  --khalty-text-muted: var(--khalty-color-smoke);
+  --khalty-border-soft: var(--khalty-color-border-soft);
+  --khalty-border-strong: var(--khalty-color-border-strong);
+  --khalty-accent-consumer: var(--khalty-color-terracotta);
+  --khalty-accent-kitchen: var(--khalty-color-clay);
+  --khalty-focus-ring: var(--khalty-color-focus-ring);
+
+  --khalty-space-0: 0;
+  --khalty-space-1: 0.25rem;
+  --khalty-space-2: 0.5rem;
+  --khalty-space-3: 0.75rem;
+  --khalty-space-4: 1rem;
+  --khalty-space-5: 1.25rem;
+  --khalty-space-6: 1.5rem;
+  --khalty-space-8: 2rem;
+  --khalty-space-10: 2.5rem;
+  --khalty-space-12: 3rem;
+  --khalty-space-16: 4rem;
+
+  --khalty-radius-sm: 0.375rem;
+  --khalty-radius-md: 0.75rem;
+  --khalty-radius-lg: 1.25rem;
+  --khalty-radius-xl: 1.75rem;
+  --khalty-radius-pill: 9999px;
+
+  --khalty-status-success: var(--khalty-color-olive);
+  --khalty-status-warning: var(--khalty-color-saffron);
+  --khalty-status-danger: var(--khalty-color-danger);
+  --khalty-status-info: var(--khalty-color-terracotta);
+}

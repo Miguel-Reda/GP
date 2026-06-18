@@ -1,0 +1,41 @@
+{
+  "name": "@khalty/contracts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./auth": "./src/auth.js",
+    "./auth.js": "./src/auth.js",
+    "./consumer-profiles": "./src/consumer-profiles.js",
+    "./consumer-profiles.js": "./src/consumer-profiles.js",
+    "./addresses": "./src/addresses.js",
+    "./addresses.js": "./src/addresses.js",
+    "./orders": "./src/orders.js",
+    "./orders.js": "./src/orders.js",
+    "./cart": "./src/cart.js",
+    "./cart.js": "./src/cart.js",
+    "./kitchens": "./src/kitchens.js",
+    "./kitchens.js": "./src/kitchens.js",
+    "./chef-operations": "./src/chef-operations.js",
+    "./chef-operations.js": "./src/chef-operations.js",
+    "./menus": "./src/menus.js",
+    "./menus.js": "./src/menus.js",
+    "./pricing": "./src/pricing.js",
+    "./pricing.js": "./src/pricing.js",
+    "./reviews": "./src/reviews.js",
+    "./reviews.js": "./src/reviews.js",
+    "./errors": "./src/errors.js",
+    "./errors.js": "./src/errors.js"
+  },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}

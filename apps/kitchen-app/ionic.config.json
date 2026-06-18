@@ -1,0 +1,7 @@
+{
+  "name": "apps/kitchen-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

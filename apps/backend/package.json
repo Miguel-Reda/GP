@@ -1,0 +1,45 @@
+{
+  "name": "@khalty/backend",
+  "version": "0.0.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./app": "./src/app.js",
+    "./config/env": "./src/config/env.js",
+    "./db/connection": "./src/db/connection.js",
+    "./http/router": "./src/http/router.js",
+    "./http/error-handler": "./src/http/error-handler.js",
+    "./http/not-found": "./src/http/not-found.js",
+    "./lib/queue": "./src/lib/queue.js",
+    "./server": "./src/server.js",
+    "./worker": "./src/worker.js"
+  },
+  "scripts": {
+    "dev": "node --watch ./src/server.js",
+    "start": "node ./src/server.js",
+    "test": "vitest run",
+    "migrate": "knex --knexfile ./knexfile.cjs migrate:latest",
+    "seed": "knex --knexfile ./knexfile.cjs seed:run"
+  },
+  "dependencies": {
+    "@adminjs/express": "6.1.1",
+    "@adminjs/objection": "^2.0.3",
+    "@khalty/contracts": "*",
+    "adminjs": "7.8.17",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "express-formidable": "1.2.0",
+    "express-session": "1.19.0",
+    "objection": "^3.1.5",
+    "knex": "^3.1.0",
+    "pg": "^8.16.3",
+    "socket.io": "^4.8.1",
+    "zod": "^4.0.17"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.4",
+    "vitest": "^3.2.4"
+  }
+}

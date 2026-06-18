@@ -1,0 +1,38 @@
+{
+  "name": "khalty",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace @khalty/backend",
+    "dev:consumer": "npm run start --workspace @khalty/consumer-app",
+    "dev:kitchen": "npm run start --workspace @khalty/kitchen-app",
+    "test:backend": "npm run test --workspace @khalty/backend",
+    "generate:dbml": "pg-to-dbml -c postgresql://khalty:khalty@127.0.0.1:55432/khalty -o docs --schema public"
+  },
+  "overrides": {
+    "@angular/animations": "20.3.19",
+    "@angular/common": "20.3.19",
+    "@angular/compiler": "20.3.19",
+    "@angular/compiler-cli": "20.3.19",
+    "@angular/core": "20.3.19",
+    "@angular/forms": "20.3.19",
+    "@angular/platform-browser": "20.3.19",
+    "@angular/platform-browser-dynamic": "20.3.19",
+    "@angular/router": "20.3.19"
+  },
+  "devDependencies": {
+    "@angular/animations": "20.3.19",
+    "@angular/common": "20.3.19",
+    "@angular/compiler": "20.3.19",
+    "@angular/compiler-cli": "20.3.19",
+    "@angular/core": "20.3.19",
+    "@angular/forms": "20.3.19",
+    "@angular/platform-browser": "20.3.19",
+    "@angular/platform-browser-dynamic": "20.3.19",
+    "@angular/router": "20.3.19",
+    "pg-to-dbml": "1.0.0"
+  }
+}

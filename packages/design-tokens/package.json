@@ -1,0 +1,18 @@
+{
+  "name": "@khalty/design-tokens",
+  "version": "0.0.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "./src/tokens.js",
+  "scripts": {
+    "test": "node --test src/tokens.test.js"
+  },
+  "exports": {
+    ".": "./src/tokens.js",
+    "./tokens": "./src/tokens.js",
+    "./tokens.js": "./src/tokens.js",
+    "./styles": "./src/index.css",
+    "./styles.css": "./src/index.css",
+    "./index.css": "./src/index.css"
+  }
+}
